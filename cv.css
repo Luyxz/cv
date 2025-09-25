@@ -1,0 +1,46 @@
+body {
+    font-family:'Trebuchet MS';
+    padding: 20px;
+    background-color:aliceblue;
+}
+
+table {
+    width:40px;
+    margin:0;
+    border-collapse: collapse;
+    background-color:azure;
+}
+
+caption {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+th, td {
+    padding: 20px 20px;
+    border: 2px solid black;
+}
+
+th {
+    background-color:azure;
+    color:black
+}
+
+tr:hover {
+    background-color: azure;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+    padding: 6px 12px;       
+    border-radius: 4px;
+    white-space: nowrap;
+    display: inline-block;       
+    border: 2px solid transparent; 
+}
+
+a:hover {
+    background-color:lightblue;  
+    cursor: pointer;
+}
